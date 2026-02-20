@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.eggs/
+.pytest_cache/
+.cursor/hooks/logs/
+# Logs from hooks (edits, subagents, session) — peek with: cat .cursor/hooks/logs/*.log
+*.log

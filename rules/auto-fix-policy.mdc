@@ -1,0 +1,14 @@
+---
+description: Auto-fix workflow policy - restrict edits to localization-targeted files only
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Auto-Fix Policy
+
+When using the auto-fix-with-sbfl flow (localization → patch → validation):
+
+- **Scoped edits**: Only modify files and lines identified in localization results
+- **No unrelated changes**: Do not refactor, rename, or modify code outside the fault region
+- **Preserve tests**: When fixing implementation bugs, preserve test assertions; fix the code under test
+- **Minimal patches**: Prefer small, targeted fixes over large refactors

@@ -1,0 +1,12 @@
+---
+description: Test conventions for this project
+globs: "**/test_*.py"
+alwaysApply: false
+---
+
+# Test Conventions
+
+- Use pytest for testing
+- Test files: `test_*.py`
+- Run with: `pytest test_*.py -v`
+- Keep tests focused; one concept per test function

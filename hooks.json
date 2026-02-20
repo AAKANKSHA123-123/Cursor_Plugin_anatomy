@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      { "command": "node hooks/session-init.js" }
+    ],
+    "afterFileEdit": [
+      { "command": "hooks/format-check.sh" }
+    ],
+    "subagentStart": [
+      {
+        "command": "hooks/log-subagent.sh",
+        "matcher": "localization|patch|validation|generalPurpose"
+      }
+    ],
+    "subagentStop": [
+      {
+        "command": "hooks/log-subagent-stop.sh",
+        "matcher": "validation|generalPurpose"
+      }
+    ],
+    "stop": [
+      { "command": "hooks/session-summary.sh" }
+    ]
+  }
+}

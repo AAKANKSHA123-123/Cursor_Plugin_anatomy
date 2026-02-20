@@ -1,0 +1,20 @@
+{
+  "name": "auto-fix-sbfl",
+  "displayName": "Auto-Fix with SBFL",
+  "author": "Cursor Plugin Anatomy",
+  "description": "Debug failing tests using spectrum-based fault localization, patch, and validation. Orchestrates localization → patch → validation workflow with subagents.",
+  "keywords": [
+    "debugging",
+    "testing",
+    "sbfl",
+    "fault-localization",
+    "pytest",
+    "auto-fix"
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "C:/projects/Cursor-plugin-anatomy"
+  }
+}
